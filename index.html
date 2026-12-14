@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>La Taberna del Dado</title>
+</head>
+
+<body>
+    <header class="encabezado">
+        <a href="#" class="logo">
+            <img src="imagenes/portada/portada.jpeg" alt="Logo La Taberna del Dado">
+            <span>LA TABERNA DEL DADO</span>
+        </a>
+
+        <input type="checkbox" id="menu">
+        <label for="menu" class="icono">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#ffffff"
+                class="icon icon-tabler icons-tabler-filled icon-tabler-menu-2">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M21 6a1 1 0 0 1 -1 1h-16a1 1 0 1 1 0 -2h16a1 1 0 0 1 1 1" />
+                <path d="M21 12a1 1 0 0 1 -1 1h-16a1 1 0 0 1 0 -2h16a1 1 0 0 1 1 1" />
+                <path d="M21 18a1 1 0 0 1 -1 1h-16a1 1 0 0 1 0 -2h16a1 1 0 0 1 1 1" />
+            </svg>
+        </label>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#productos">Productos</a>
+            <a href="#eventos">Partidas</a>
+            <a href="#faq">Preguntas</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 3.1. Portada -->
+        <section class="hero" id="inicio">
+            <div class="hero-contenido">
+                <span class="etiqueta">AVENTURAS EN CADA TIRADA</span>
+                <h1>Tu punto de encuentro para juegos de mesa y rol</h1>
+                <p>Explora mundos fantásticos, desafía tu estrategia y comparte partidas inolvidables con nuestra selección de juegos de tablero, cartas y accesorios de rol.</p>
+                <a href="#productos" class="boton">Ver Catálogo</a>
+            </div>
+        </section>
+
+        <!-- 3.2. Descripción -->
+        <section class="nosotros" id="nosotros">
+            <div>
+                <h2>Sobre La Taberna del Dado</h2>
+                <p>Nacimos como un refugio para jugadores casuales, estrategas veteranos y narradores de rol. Además de ofrecer los títulos más destacados del mercado, contamos con mesas abiertas para que pruebes juegos antes de llevarlos a casa.</p>
+                <a href="#contacto" class="boton">Visítanos</a>
+            </div>
+            <img src="imagenes/productos/nosotros.jpeg" alt="Mesa con juegos de tablero y dados">
+        </section>
+
+        <!-- 3.3. Productos -->
+        <section class="servicios" id="productos">
+            <h2>Nuestros Productos</h2>
+            <p class="subtitulo">Títulos y accesorios recomendados para tu próxima sesión de juego.</p>
+            <div class="contenedor">
+                <article class="tarjeta">
+                    <img src="imagenes/productos/juego-estrategia.jpeg" alt="Juego de estrategia medieval">
+                    <div class="contenido">
+                        <h3>Conquista de Reinos</h3>
+                        <p>Juego de estrategia y gestión de recursos para 2 a 4 jugadores.</p>
+                        <p>Precio: $48.00</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <img src="imagenes/productos/set-dados.jpeg" alt="Set de dados poliédricos">
+                    <div class="contenido">
+                        <h3>Set de Dados Rúnicos</h3>
+                        <p>7 dados poliédricos de resina con números grabados en dorado.</p>
+                        <p>Precio: $16.50</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <img src="imagenes/productos/juego-cartas.jpeg" alt="Juego de cartas de fantasía">
+                    <div class="contenido">
+                        <h3>Duelo de Hechiceros</h3>
+                        <p>Juego de construcción de mazos con más de 150 cartas ilustradas.</p>
+                        <p>Precio: $29.00</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 7. Reto - Sección Adicional 1: Noches de Partidas -->
+        <section class="servicios" id="eventos">
+            <h2>Noches de Partidas Abiertas</h2>
+            <p class="subtitulo">Únete a nuestras mesas semanales en la tienda.</p>
+            <div class="contenedor">
+                <article class="tarjeta">
+                    <div class="contenido">
+                        <h3>Viernes de Rol (One-Shots)</h3>
+                        <p>Sesiones de 3 horas guiadas por nuestros narradores. No necesitas experiencia previa.</p>
+                        <p>Horario: Viernes 18:30</p>
+                    </div>
+                </article>
+                <article class="tarjeta">
+                    <div class="contenido">
+                        <h3>Sábados de Estrategia</h3>
+                        <p>Mesas libres para probar juegos de tablero modernos y torneos amistosos de cartas.</p>
+                        <p>Horario: Sábados 15:00</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 7. Reto - Sección Adicional 2: Preguntas Frecuentes -->
+        <section class="nosotros" id="faq">
+            <div>
+                <h2>Preguntas Frecuentes</h2>
+                <p><strong>¿Necesito tener mis propios dados para jugar?</strong> No, en la tienda prestamos dados, manuales y tableros sin costo adicional durante los eventos.</p>
+                <p><strong>¿Traen juegos bajo pedido?</strong> Sí, gestionamos encargos de expansiones y ediciones especiales en español e inglés.</p>
+            </div>
+        </section>
+
+        <!-- 3.4. Contactos -->
+        <section class="contacto" id="contacto">
+            <h2>Contáctanos</h2>
+            <p>Reserva tu mesa o consulta la disponibilidad de nuestros juegos.</p>
+            <address class="contenedor">
+                <div class="item-contacto">
+                    <img src="imagenes/iconos/ubicacion.svg" alt="Ubicación">
+                    <h3>Ubicación</h3>
+                    <a href="https://maps.google.com/?q=Quito,Ecuador" target="_blank" class="boton">Av. República y Calle del Dragón</a>
+                </div>
+                <div class="item-contacto">
+                    <img src="imagenes/iconos/correo.svg" alt="Correo">
+                    <h3>Correo</h3>
+                    <a href="mailto:gremio@latabernadeldado.com" class="boton">gremio@latabernadeldado.com</a>
+                </div>
+                <div class="item-contacto">
+                    <img src="imagenes/iconos/telefono.svg" alt="Teléfono">
+                    <h3>Teléfono</h3>
+                    <a href="tel:+593987654321" class="boton">+593 98 765 4321</a>
+                </div>
+            </address>
+        </section>
+    </main>
+
+    <!-- 3.5. Pie de página -->
+    <footer>
+        <p>2026 La Taberna del Dado - Todos los derechos reservados &copy;</p>
+        <div class="redes">
+            <a href="https://facebook.com" target="_blank">
+                <img src="imagenes/iconos/facebook.svg" alt="Facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+                <img src="imagenes/iconos/instagram.svg" alt="Instagram">
+            </a>
+        </div>
+    </footer>
+</body>
+
+</html>
