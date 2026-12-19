@@ -429,3 +429,160 @@ footer p {
 .faq details p {
     margin: 10px 0 0;
 }
+
+/* ==========================================================
+   5. Diseño responsive
+   ========================================================== */
+
+/* Teléfono móvil: menos de 768 px - organización vertical */
+@media screen and (max-width: 767px) {
+    h2 {
+        font-size: 24px;
+    }
+
+    .tarjeta img {
+        height: 180px;
+    }
+
+    .evento {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .boton {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+/* Tableta: entre 768 px y 1023 px - dos columnas */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .portada h1 {
+        font-size: 40px;
+    }
+
+    .nosotros,
+    .productos,
+    .eventos,
+    .faq,
+    .contacto {
+        padding: 56px 40px;
+    }
+
+    .nosotros img {
+        height: 320px;
+    }
+
+    .tarjeta,
+    .faq details {
+        flex: 1 1 calc(50% - 24px);
+    }
+
+    .tarjeta:last-child {
+        flex-basis: 100%;
+    }
+
+    .tarjeta:last-child img {
+        height: 260px;
+    }
+
+    .evento {
+        flex: 1 1 100%;
+    }
+
+    .item-contacto {
+        flex: 1 1 calc(33% - 24px);
+    }
+}
+
+/* Tableta y computadora: reglas compartidas desde 768 px */
+@media screen and (min-width: 768px) {
+    .contenedor {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .contacto address {
+        margin-top: 36px;
+    }
+}
+
+/* Computadora: 1024 px en adelante - distribución amplia */
+@media screen and (min-width: 1024px) {
+    .barra {
+        padding: 14px 8%;
+    }
+
+    .icono {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+        flex-direction: row;
+        gap: 28px;
+        position: static;
+        width: auto;
+        padding: 0;
+        background-color: transparent;
+    }
+
+    .portada h1 {
+        font-size: 52px;
+        max-width: 900px;
+    }
+
+    .eslogan {
+        font-size: 19px;
+    }
+
+    .nosotros {
+        flex-direction: row;
+        align-items: center;
+        gap: 48px;
+        padding: 80px 8%;
+        text-align: left;
+    }
+
+    .nosotros img {
+        width: 50%;
+        height: 380px;
+    }
+
+    .nosotros-texto {
+        flex: 1;
+    }
+
+    .productos,
+    .eventos,
+    .faq,
+    .contacto {
+        padding: 72px 8%;
+    }
+
+    .tarjeta,
+    .evento,
+    .item-contacto {
+        flex: 1 1 0;
+    }
+
+    .evento {
+        flex-direction: column;
+    }
+
+    .faq details {
+        flex: 1 1 calc(50% - 24px);
+    }
+
+    footer {
+        flex-direction: row;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 24px 8%;
+    }
+}
