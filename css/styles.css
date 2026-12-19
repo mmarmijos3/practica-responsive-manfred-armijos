@@ -200,6 +200,11 @@ nav a:hover {
     border-radius: 10px;
 }
 
+.nosotros .boton:hover {
+    background-color: var(--color-blanco);
+    color: var(--color-titulos);
+}
+
 .nosotros p {
     font-size: 17px;
     margin: 0 0 24px;
