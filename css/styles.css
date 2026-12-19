@@ -344,3 +344,88 @@ footer p {
 .redes a:hover img {
     transform: scale(1.2);
 }
+
+/* 7. Reto - Sección adicional 1: Noches de partidas */
+.eventos {
+    padding: 48px 20px;
+    text-align: center;
+    background-color: #EAE3D4;
+}
+
+.evento {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+    text-align: left;
+    background-color: var(--color-fondo);
+    border: 2px dashed var(--color-destacado);
+    border-radius: 10px;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+.evento:hover {
+    background-color: var(--color-blanco);
+    box-shadow: 0 6px 18px rgba(20, 30, 48, 0.18);
+}
+
+.evento img {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+.evento h3 {
+    margin: 0 0 6px;
+    font-size: 19px;
+    color: var(--color-titulos);
+}
+
+.evento p {
+    margin: 0 0 8px;
+}
+
+.horario {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background-color: var(--color-titulos);
+    color: var(--color-blanco);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* 7. Reto - Sección adicional 2: Preguntas frecuentes */
+.faq {
+    padding: 48px 20px;
+    text-align: center;
+}
+
+.faq details {
+    background-color: var(--color-blanco);
+    border: 1px solid #E2DACB;
+    border-radius: 10px;
+    padding: 16px 20px;
+    text-align: left;
+    box-shadow: 0 3px 10px rgba(20, 30, 48, 0.08);
+}
+
+.faq summary {
+    font-weight: bold;
+    color: var(--color-titulos);
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.faq summary:hover {
+    color: var(--color-secundario);
+}
+
+.faq details[open] {
+    border-color: var(--color-destacado);
+}
+
+.faq details p {
+    margin: 10px 0 0;
+}
