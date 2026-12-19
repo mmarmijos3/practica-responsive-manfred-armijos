@@ -1,3 +1,10 @@
+/* ==========================================================
+   La Taberna del Dado - hoja de estilos
+   Enfoque mobile-first: las reglas base sirven para teléfonos
+   y las media queries del final amplían a tableta y computadora.
+   ========================================================== */
+
+/* 4.1. Estilos generales */
 * {
     box-sizing: border-box;
 }
@@ -11,16 +18,29 @@
     --color-blanco: #FFFFFF;
 }
 
-body {
-    margin: 0;
-    color: var(--color-blanco);
-    background-color: var(--color-fondo);
-    font-family: 'Lato', sans-serif;
-    font-size: 16px;
+html {
+    scroll-behavior: smooth;
 }
 
-h1, h2, h3, .logo {
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+h1, h2, h3, .logo, .pie-nombre {
     font-family: 'Cinzel', serif;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 28px;
+    color: var(--color-titulos);
+    margin: 0 0 12px;
 }
 
 img {
@@ -28,13 +48,52 @@ img {
     display: block;
 }
 
-/* Encabezado y Navegación */
-.encabezado {
+.subtitulo {
+    margin: 0 auto 28px;
+    max-width: 600px;
+}
+
+.boton {
+    display: inline-block;
     background-color: var(--color-destacado);
-    padding: 12px 20px;
+    color: var(--color-titulos);
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(20, 30, 48, 0.25);
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+/* 4.7. Interactividad: botón principal */
+.boton:hover {
+    background-color: var(--color-titulos);
+    color: var(--color-blanco);
+    transform: translateY(-3px);
+}
+
+/* 4.2. Estilos del encabezado */
+.encabezado {
+    height: auto;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(244, 241, 234, 0.78), rgba(244, 241, 234, 0.78)), url(../imagenes/portada/portada.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: var(--color-titulos);
+    display: flex;
+    flex-direction: column;
+}
+
+.barra {
+    position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 12px 20px;
+    background-color: var(--color-destacado);
 }
 
 .logo {
@@ -43,32 +102,31 @@ img {
     gap: 10px;
     color: var(--color-titulos);
     text-decoration: none;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
 }
 
 .logo img {
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
+    width: 36px;
+    height: 36px;
 }
 
-/* Menu */
+/* Menú desplegable para pantallas pequeñas (checkbox oculto) */
 #menu {
     display: none;
 }
 
 .icono {
-    color: var(--color-blanco);
+    display: flex;
     cursor: pointer;
 }
 
 nav {
     display: none;
     flex-direction: column;
-    gap: 20px;
+    gap: 16px;
     position: absolute;
-    top: 64px;
+    top: 100%;
     left: 0;
     width: 100%;
     padding: 20px;
@@ -77,12 +135,10 @@ nav {
 }
 
 nav a {
-    display: flex;
-    align-items: center;
-    gap: 10px;
     color: var(--color-titulos);
     text-decoration: none;
     font-weight: bold;
+    transition: color 0.3s;
 }
 
 nav a:hover {
@@ -93,85 +149,93 @@ nav a:hover {
     display: flex;
 }
 
-/* Portada */
-.hero {
-    min-height: 100vh;
-    background-image: linear-gradient(#F4F1EAbf), url(../imagenes/portada/portada.jpeg);
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+.portada {
+    flex: 1;
     display: flex;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
-    padding: 48px 8%;
+    padding: 48px 20px;
 }
 
-.hero-contenido {
-    max-width: 650px;
-    color: var(--color-texto);
-}
-
-.hero .etiqueta {
+.etiqueta {
     color: var(--color-secundario);
     font-weight: bold;
+    text-transform: uppercase;
     letter-spacing: 2px;
+    margin: 0;
 }
 
-.hero h1 {
-    color: var(--color-titulos);
-    font-size: 42px;
-    margin: 20px 0;
+.portada h1 {
+    font-size: 30px;
+    margin: 16px 0;
 }
 
-.hero p {
-    font-size: 18px;
-    line-height: 1.6;
-    margin-top: 30px;
+.eslogan {
+    font-size: 17px;
+    max-width: 650px;
+    margin: 0 0 28px;
 }
 
-.boton {
-    display: inline-block;
-    background-color: var(--color-destacado);
-    color: var(--color-blanco);
-    padding: 14px 28px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.boton:hover {
+/* 4.3. Estilos de la sección descriptiva */
+.nosotros {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 40px 20px;
     background-color: var(--color-titulos);
-}
-
-/* Productos y Eventos */
-.servicios {
-    padding: 30px 20px;
+    color: var(--color-blanco);
     text-align: center;
-    color: var(--color-texto);
 }
 
-.servicios h2 {
-    color: var(--color-titulos);
+.nosotros h2 {
+    color: var(--color-destacado);
+}
+
+.nosotros img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 4px solid var(--color-destacado);
+    border-radius: 10px;
+}
+
+.nosotros p {
+    font-size: 17px;
+    margin: 0 0 24px;
+}
+
+/* 4.4. Estilos de productos */
+.productos {
+    padding: 48px 20px;
+    text-align: center;
 }
 
 .contenedor {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    align-items: stretch;
+    gap: 24px;
 }
 
 .tarjeta {
-    background-color: var(--color-destacado);
+    background-color: var(--color-blanco);
+    border: 1px solid #E2DACB;
     border-radius: 10px;
     overflow: hidden;
     text-align: left;
-    box-shadow: 0 3px 12px var(--color-destacado);
+    box-shadow: 0 3px 12px rgba(20, 30, 48, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(20, 30, 48, 0.25);
 }
 
 .tarjeta img {
     width: 100%;
-    height: 190px;
+    height: 200px;
     object-fit: cover;
 }
 
@@ -180,123 +244,103 @@ nav a:hover {
 }
 
 .contenido h3 {
-    color: var(--color-blanco);
+    font-size: 20px;
+    color: var(--color-titulos);
+    margin: 0 0 8px;
 }
 
 .contenido p {
-    line-height: 1.5;
+    margin: 0 0 10px;
 }
 
-/* Nosotros y FAQ */
-.nosotros {
-    padding: 35px 20px;
-    background-color: var(--color-titulos);
+.precio {
+    font-weight: bold;
+    font-size: 18px;
+    color: var(--color-secundario);
 }
 
-.nosotros p {
-    line-height: 1.5;
-}
-
-.nosotros img {
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-    border-radius: 10px;
-    margin-top: 20px;
-}
-
-/* Contacto */
+/* 4.5. Estilos de contactos */
 .contacto {
-    background-color: var(--color-destacado);
+    background-color: var(--color-titulos);
     color: var(--color-blanco);
     text-align: center;
-    padding: 40px 20px;
+    padding: 48px 20px;
 }
 
 .contacto h2 {
-    font-size: 25px;
-}
-
-.contacto p {
-    line-height: 1.5;
+    color: var(--color-destacado);
 }
 
 .contacto address {
     font-style: normal;
+    margin-top: 28px;
 }
 
 .item-contacto {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
 }
 
 .item-contacto img {
-    width: 32px;
-    height: 32px;
+    width: 40px;
+    height: 40px;
 }
 
-.contacto .boton {
-    background-color: var(--color-secundario);
-    color: var(--color-blanco);
-    padding: 10px 18px;
-    text-decoration: none;
+.item-contacto h3 {
+    margin: 10px 0 6px;
+    font-size: 18px;
+}
+
+.item-contacto a {
+    color: var(--color-destacado);
     font-weight: bold;
-    border-radius: 15px;
+    overflow-wrap: anywhere;
+    transition: color 0.3s;
 }
 
-.contacto .boton:hover {
-    background-color: var(--color-titulos);
+.item-contacto a:hover {
+    color: var(--color-blanco);
 }
 
-/* Footer */
+/* 4.6. Estilos del pie de página */
 footer {
-    background-color: var(--color-fondo);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    background-color: var(--color-destacado);
     color: var(--color-titulos);
     text-align: center;
-    padding: 18px;
-    font-size: 13px;
+    padding: 24px 20px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 0;
+}
+
+.pie-nombre {
+    font-size: 18px;
+    font-weight: bold;
 }
 
 .redes {
     display: flex;
     justify-content: center;
-    gap: 15px;
+    gap: 16px;
+    margin-top: 6px;
 }
 
 .redes img {
-    width: 24px;
-    height: 24px;
+    width: 28px;
+    height: 28px;
+    transition: transform 0.3s;
 }
 
-/* Estilos para tablet (768px a 1023px) */
-@media screen and (min-width: 768px) {
-    .contenedor {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-    }
-
-    .tarjeta, .item-contacto {
-        flex: 1 1 280px;
-    }
-
-    .nosotros {
-        padding: 48px;
-    }
-}
-
-/* Estilos para pc (1024px en adelante) */
-@media screen and (min-width: 1024px) {
-    .icono {
-        display: none;
-    }
-
-    nav {
-        display: flex;
-        flex-direction: row;
-        position: static;
-        width: auto;
-        padding: 0;
-    }
+.redes a:hover img {
+    transform: scale(1.2);
 }
